@@ -80,7 +80,7 @@ fig1 <- (p_rank + theme(strip.text = element_text(face = "bold"))) /
   plot_annotation(
     title    = "The trend behind the headlines: Singapore steady, UAE climbing, US and UK slipping",
     subtitle = "Henley Passport Index, 2018–2026. Top row: rank (1 = best). Bottom row: visa-free score.",
-    caption  = "Source: Henley & Partners. Pre-2020 reconstructed from Wayback Machine snapshots; 2020 onward from Henley's quarterly PDF infographics."
+    caption  = "Source: Henley & Partners. Pre-2020 values retrieved from Internet Archive (Wayback Machine) snapshots of henleypassportindex.com; 2020 onward from Henley's quarterly PDF infographics."
   ) &
   theme(plot.title    = element_text(face = "bold", size = 13),
         plot.subtitle = element_text(colour = "grey30", size = 10),
